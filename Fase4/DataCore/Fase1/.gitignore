@@ -1,0 +1,11 @@
+# Directorios de compilación .NET
+bin/
+obj/
+
+# Archivos de usuario e IDEs
+*.user
+.vs/
+.vscode/
+
+# Configuración local
+appsettings.Development.json
